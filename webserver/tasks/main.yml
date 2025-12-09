@@ -1,0 +1,11 @@
+---
+# tasks file for webserver
+- name: install web-server
+  apt:
+    name: '{{ item }}'
+    update_cache: yes
+    state: present
+  with_items:
+    - openjdk-11-jdk
+    - tomcat9
+  notify: tomcat started  

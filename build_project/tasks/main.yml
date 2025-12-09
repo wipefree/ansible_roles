@@ -1,0 +1,6 @@
+---
+# tasks file for build_project
+- name: building project to WAR
+  command: mvn package -DskipTest
+  args:
+    chdir:  '{{ project_folder }}'

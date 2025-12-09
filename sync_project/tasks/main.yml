@@ -1,0 +1,8 @@
+---
+# deploying a project on a web server
+
+- name: synchronize project file slave1 -> master
+  synchronize:
+    src: '{{project_folder}}/{{war_folder}}/{{war_file}}'
+    dest: '/tmp'
+    mode: pull

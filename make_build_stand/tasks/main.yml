@@ -1,0 +1,10 @@
+---
+# tasks file for make_build_stand
+- name: install needed soft for compile project
+  apt:
+    name:
+      - default-jdk
+      - maven
+    state: present
+
+

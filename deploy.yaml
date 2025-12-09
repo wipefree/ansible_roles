@@ -1,0 +1,19 @@
+- name: compiling project
+  hosts: slave1
+  become: yes
+
+  roles:
+    - common
+    - make_build_stand
+    - clone_project
+    - build_project
+    - sync_project
+
+- name: creating and launching a web server
+  hosts: slave2
+  become: yes
+
+  roles:
+    - common
+    - webserver
+    - push_to_web

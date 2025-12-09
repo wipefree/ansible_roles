@@ -1,0 +1,8 @@
+---
+# tasks file for push_to_web
+- name: synchronize project file master -> webserver
+  synchronize:
+    src: '/tmp/{{war_file}}'
+    dest: '{{app_folder}}'
+    mode: push
+  delegate_to: localhost

@@ -1,0 +1,6 @@
+---
+# vars file for common
+project_folder: /tmp/boxfuse-sample-java-war-hello
+project_link: 'https://github.com/boxfuse/boxfuse-sample-java-war-hello.git'
+war_folder: 'target'
+war_file: 'hello-1.0.war'
